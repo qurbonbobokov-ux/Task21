@@ -1,0 +1,14 @@
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/bin/Debug/net10.0/Caches
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/bin/Debug/net10.0/Caches.deps.json
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/bin/Debug/net10.0/Caches.runtimeconfig.json
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/bin/Debug/net10.0/Caches.dll
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/bin/Debug/net10.0/Caches.pdb
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/obj/Debug/net10.0/Caches.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/obj/Debug/net10.0/Caches.AssemblyInfoInputs.cache
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/obj/Debug/net10.0/Caches.AssemblyInfo.cs
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/obj/Debug/net10.0/Caches.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/obj/Debug/net10.0/Caches.dll
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/obj/Debug/net10.0/refint/Caches.dll
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/obj/Debug/net10.0/Caches.pdb
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/obj/Debug/net10.0/Caches.genruntimeconfig.cache
+/Users/user/Desktop/C# Cource/Day21/classtask/Cahes/Caches/obj/Debug/net10.0/ref/Caches.dll
